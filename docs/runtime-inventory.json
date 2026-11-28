@@ -1,0 +1,363 @@
+{
+  "indus": {
+    "python": "3.12.10",
+    "observationOnly": true,
+    "hashLockedInstall": false,
+    "packages": [
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7"
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.2"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6"
+      },
+      {
+        "name": "einops",
+        "version": "0.8.2"
+      },
+      {
+        "name": "fastapi",
+        "version": "0.165.0"
+      },
+      {
+        "name": "filelock",
+        "version": "4.2.4"
+      },
+      {
+        "name": "fsspec",
+        "version": "2026.9.0"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "hf-xet",
+        "version": "1.8.0"
+      },
+      {
+        "name": "httpcore2",
+        "version": "2.16.2"
+      },
+      {
+        "name": "httpx2",
+        "version": "2.16.2"
+      },
+      {
+        "name": "huggingface_hub",
+        "version": "2.4.0"
+      },
+      {
+        "name": "idna",
+        "version": "3.20"
+      },
+      {
+        "name": "Jinja2",
+        "version": "3.1.6"
+      },
+      {
+        "name": "markdown-it-py",
+        "version": "4.3.0"
+      },
+      {
+        "name": "MarkupSafe",
+        "version": "3.0.3"
+      },
+      {
+        "name": "mdurl",
+        "version": "0.1.2"
+      },
+      {
+        "name": "mpmath",
+        "version": "1.3.0"
+      },
+      {
+        "name": "networkx",
+        "version": "3.7"
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5"
+      },
+      {
+        "name": "opentelemetry-api",
+        "version": "1.45.2"
+      },
+      {
+        "name": "packaging",
+        "version": "26.3"
+      },
+      {
+        "name": "pip",
+        "version": "26.3"
+      },
+      {
+        "name": "pocket-tts",
+        "version": "3.1.0"
+      },
+      {
+        "name": "psutil",
+        "version": "7.2.2"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5"
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.0"
+      },
+      {
+        "name": "python-multipart",
+        "version": "0.0.34"
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.4"
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2"
+      },
+      {
+        "name": "rich",
+        "version": "15.0.0"
+      },
+      {
+        "name": "safetensors",
+        "version": "0.8.0"
+      },
+      {
+        "name": "scipy",
+        "version": "1.18.1"
+      },
+      {
+        "name": "sentencepiece",
+        "version": "0.2.3"
+      },
+      {
+        "name": "setuptools",
+        "version": "78.1.0"
+      },
+      {
+        "name": "shellingham",
+        "version": "1.5.4"
+      },
+      {
+        "name": "starlette",
+        "version": "1.10.0"
+      },
+      {
+        "name": "sympy",
+        "version": "1.14.0"
+      },
+      {
+        "name": "tokenizers",
+        "version": "0.23.3"
+      },
+      {
+        "name": "torch",
+        "version": "2.7.1+cpu"
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.1"
+      },
+      {
+        "name": "truststore",
+        "version": "0.10.5"
+      },
+      {
+        "name": "typer",
+        "version": "0.29.2"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.0"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.54.0"
+      }
+    ],
+    "modelFiles": [
+      {
+        "path": "config.yaml",
+        "bytes": 1081,
+        "sha256": "8ea0961c227805c6a7f131a695e592cccb5466ede6f7865068692348a525f243"
+      },
+      {
+        "path": "LICENSE.md",
+        "bytes": 1715,
+        "sha256": "5a896e1ac377f5a5e21de9baffca38b3f05f9446042d4d81500ad7f2d2c3e1f8"
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 438033312,
+        "sha256": "b9230a58d35149d88cc7af251374859fbd030fbc47022a1045d0321e8ed01cb5"
+      },
+      {
+        "path": "normalizer/base_normalizer.py",
+        "bytes": 2343,
+        "sha256": "4e82dff495eaa3c197f08d58972a156a82d561bf6637b3713fcfdf1edc39e644"
+      },
+      {
+        "path": "normalizer/en_normalizer.py",
+        "bytes": 19972,
+        "sha256": "a4bdfcb8ceb5a4e5d3dc05628428c5d4a5d75b9a87600abfa96a8a31cd34ce00"
+      },
+      {
+        "path": "normalizer/hi_normalizer.py",
+        "bytes": 31953,
+        "sha256": "1deca04e081ba796ed6f4bee415f0d9fc354fdc14a7af1612ed6bd84e617c270"
+      },
+      {
+        "path": "normalizer/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "requirements.txt",
+        "bytes": 376,
+        "sha256": "391722d6516f7b1f2633d79bb89a77dbe7d008f37de0b50de40571c002535705"
+      },
+      {
+        "path": "speak.py",
+        "bytes": 6625,
+        "sha256": "7b6b124158607cc917fb8e0c84e574cf76f95afded0f4f428be839684fde3840"
+      },
+      {
+        "path": "tokenizer.model",
+        "bytes": 316130,
+        "sha256": "021f2219302c000196c5ede00061fcb47ce5f45104e8bc713775c279de5b3357"
+      },
+      {
+        "path": "voices/inaya.safetensors",
+        "bytes": 3442480,
+        "sha256": "85e5964df263fb6cf93de881d79dd9a9b05b6e8c2a8350723e7cfee27604530f"
+      }
+    ],
+    "repository": "Indus-Labs/indus-pocket-tts",
+    "revision": "39899d3c1dcda47a7ef167cd222419feb86abeb9"
+  },
+  "kokoro": {
+    "python": "3.12.16",
+    "observationOnly": true,
+    "hashLockedInstall": false,
+    "packages": [
+      {
+        "name": "addict",
+        "version": "2.4.0"
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0"
+      },
+      {
+        "name": "cloudpickle",
+        "version": "3.1.3"
+      },
+      {
+        "name": "dlinfo",
+        "version": "2.0.0"
+      },
+      {
+        "name": "espeakng-loader",
+        "version": "0.2.4"
+      },
+      {
+        "name": "flatbuffers",
+        "version": "25.12.19"
+      },
+      {
+        "name": "joblib",
+        "version": "1.6.0"
+      },
+      {
+        "name": "kokoro-onnx",
+        "version": "0.6.1"
+      },
+      {
+        "name": "misaki-fork",
+        "version": "0.9.6"
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5"
+      },
+      {
+        "name": "onnxruntime",
+        "version": "1.32.0"
+      },
+      {
+        "name": "packaging",
+        "version": "26.3"
+      },
+      {
+        "name": "phonemizer",
+        "version": "3.6.0"
+      },
+      {
+        "name": "pip",
+        "version": "26.3"
+      },
+      {
+        "name": "protobuf",
+        "version": "7.36.2"
+      },
+      {
+        "name": "regex",
+        "version": "2026.11.19"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      }
+    ],
+    "modelFiles": [
+      {
+        "path": "kokoro-v1.0.onnx",
+        "bytes": 325505369,
+        "sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a"
+      },
+      {
+        "path": "voices-v1.0.bin",
+        "bytes": 28214398,
+        "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+      }
+    ]
+  }
+}

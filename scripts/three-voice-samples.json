@@ -1,0 +1,18 @@
+[
+  {"id":"01-hindi","emotion":"natural","text":"आज का दिन कैसा रहा? मैं तुम्हारी बात सुन रही हूँ। आराम से बताओ, कोई जल्दी नहीं है।"},
+  {"id":"02-english","emotion":"natural","text":"Hello Aarav. Good morning! Your interest in technology is interesting. I love you, and I am glad we can talk."},
+  {"id":"03-hinglish","emotion":"natural","text":"आज mood अच्छा है। Let's make a simple plan, फिर आराम से काम करेंगे।"},
+  {"id":"04-english-first","emotion":"natural","text":"Let's solve this together. पहले बताओ, तुम्हें किस हिस्से में मदद चाहिए?"},
+  {"id":"05-hindi-first","emotion":"natural","text":"पहले थोड़ा पानी पी लो। Then we can talk about your day."},
+  {"id":"06-loanwords","emotion":"natural","text":"Aarav, आज AI, Computer, Assistant और Technology की बात करेंगे। Hello Sir, your interest makes sense."},
+  {"id":"07-happy","emotion":"happy","text":"अरे वाह! तुम आ गए। आज क्या मज़ेदार करने वाले हैं?"},
+  {"id":"08-excited","emotion":"excited","text":"सच में? ये तो कमाल की खबर है! तुम्हारी मेहनत रंग लाई।"},
+  {"id":"09-caring","emotion":"caring","text":"कोई बात नहीं, आज थोड़ा मुश्किल दिन था। पहले आराम से साँस लो। मैं सुन रही हूँ।"},
+  {"id":"10-teasing","emotion":"teasing","text":"अच्छा, तो अब मेरी याद आई? चलो, इस बार माफ किया। बताओ, क्या चल रहा है?"},
+  {"id":"11-mock-angry","emotion":"mock-angry","text":"अरे! इतनी अच्छी खबर थी और मुझे बताया भी नहीं? ये तो थोड़ी नाइंसाफी हुई।"},
+  {"id":"12-serious","emotion":"serious","text":"यह ज़रूरी बात है। पहले सारी जानकारी देख लेते हैं। फिर सोच समझकर अगला कदम तय करेंगे।"},
+  {"id":"13-curious","emotion":"curious","text":"अच्छा, तुम्हें ये विचार कैसे आया? मुझे थोड़ा और बताओ।"},
+  {"id":"14-reaction","emotion":"funny","text":"अरे बाप रे! तुम्हारी बातें भी कमाल की होती हैं। ये तो मज़ेदार था।"},
+  {"id":"15-long","emotion":"calm","text":"चलो, आज आराम से बात करते हैं। पहले बताओ कि तुम्हारा दिन कैसा रहा। अगर कुछ अच्छा हुआ तो उसकी खुशी मनाते हैं। अगर कुछ मुश्किल था तो उसे मिलकर समझते हैं। हर बात का जवाब तुरंत मिलना ज़रूरी नहीं है। कभी थोड़ा रुकना भी अच्छा होता है। अब बताओ, कहाँ से शुरू करें?"},
+  {"id":"16-numbers","emotion":"professional","text":"इस कंप्यूटर में 16 GB RAM है। तापमान 42 डिग्री है। आज 2500 रुपये जमा हुए। अगले 3 कदम ध्यान से देखो। LUNA 2.0 तैयार है।"}
+]

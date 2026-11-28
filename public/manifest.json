@@ -1,0 +1,41 @@
+{
+  "name": "LUNA 2.0 — Personal AI Companion",
+  "short_name": "LUNA",
+  "description": "Your personal AI companion — intelligent chat and natural Hindi voice conversations, on every device.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "lang": "hi-IN",
+  "categories": ["productivity", "utilities", "social"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Talk to LUNA",
+      "short_name": "Talk",
+      "description": "Open voice mode directly",
+      "url": "/?mode=talk"
+    }
+  ]
+}

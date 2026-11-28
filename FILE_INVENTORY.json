@@ -1,0 +1,578 @@
+{
+  "algorithm": "SHA-256",
+  "selfExcluded": true,
+  "deliverableFileCount": 115,
+  "subdirectoryCount": 20,
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 531,
+      "sha256": "306f25a4ed727b234371e307b538dbc51bde09e3ba942268b28f5f351b82ca32"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 665,
+      "sha256": "abde0d9df1042452ecf989a8490c9447ecdece039d20383e529056153e8a02d5"
+    },
+    {
+      "path": ".node-version",
+      "bytes": 8,
+      "sha256": "b911698dc3cf3227d34d0ad6727f1c4408791203c9665de99ab959331a1fb07d"
+    },
+    {
+      "path": "GITHUB_EXPORT_MANIFEST.md",
+      "bytes": 11954,
+      "sha256": "bb3ff3dfc76f42ffacb48304dc1121635d8b75d78fefe76b18c30863f12f3932"
+    },
+    {
+      "path": "LUNA_ARCHITECTURE.md",
+      "bytes": 1957,
+      "sha256": "60b8a337358bb8dcdb2f7d9ad5d0db8d86f539ce5332d8430c466cece00d7b88"
+    },
+    {
+      "path": "LUNA_DEVICE_COMPATIBILITY.md",
+      "bytes": 1167,
+      "sha256": "e7a575eda9436456e38851c33e792ff5c2e12158562da716debcc103b016caea"
+    },
+    {
+      "path": "LUNA_ELEVENLABS_SETUP.md",
+      "bytes": 1558,
+      "sha256": "08f92198f43003de2a38f6bd992c28b001fc495ac343f04d86789f7708634d8f"
+    },
+    {
+      "path": "LUNA_LOCAL_HINDI_VOICE_ATTRIBUTION.md",
+      "bytes": 968,
+      "sha256": "2a624f20a5f94555a7ec3ef5e3d58f9481f7afe74eb90739c658799aae0ea98a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2358,
+      "sha256": "8482d685d3f1fc93c8c9ee3ac315ca449ca16457acca203f93e1e8e4935b6515"
+    },
+    {
+      "path": "build-resources/luna.ico",
+      "bytes": 41086,
+      "sha256": "e323cf0a591eabd1567f3ddb5be08b20bebe631267b257591596848123eed07d"
+    },
+    {
+      "path": "docs/DEPLOYMENT_BOUNDARY.md",
+      "bytes": 921,
+      "sha256": "93888eb6c92abed982c252553b57f4ab51aa9c3aec665f3f95c166ee6d56176a"
+    },
+    {
+      "path": "docs/LOCAL_RUNTIME_SETUP.md",
+      "bytes": 4723,
+      "sha256": "366c779acce0872c6c80b024cfc4039492fe7f0a31202aac0dfd79eea1a5084b"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "bytes": 3031,
+      "sha256": "36e5235a54fd266c148757fc51261fa75bfe7cef94076c20f48fcedd1555a3e2"
+    },
+    {
+      "path": "docs/THIRD_PARTY_NOTICES.md",
+      "bytes": 2213,
+      "sha256": "33c9a6cd89e79a5f04a77e762e976577c3f63a1f5de8695bac837499b331365c"
+    },
+    {
+      "path": "docs/indus-runtime-observed.txt",
+      "bytes": 1078,
+      "sha256": "cb049559413d617cc3e1711289389157f9dbe533a840c949f6ed4be37a98481e"
+    },
+    {
+      "path": "docs/kokoro-runtime-observed.txt",
+      "bytes": 479,
+      "sha256": "c8d8d4395394c2b38e385f2aad2517e1881bcd98334e5743979c917972809e82"
+    },
+    {
+      "path": "docs/runtime-inventory.json",
+      "bytes": 7613,
+      "sha256": "f7c6f40d01b6a72183b9f9a7f0a4e0eae764e00de95293795d36fdda96837157"
+    },
+    {
+      "path": "docs/third-party/INDUS_LICENSE.md",
+      "bytes": 1715,
+      "sha256": "5a896e1ac377f5a5e21de9baffca38b3f05f9446042d4d81500ad7f2d2c3e1f8"
+    },
+    {
+      "path": "electron/indus_worker.py",
+      "bytes": 9281,
+      "sha256": "7c4c40c36c442a4777af5d2e7e102e136faa2e75b7e22504be70a85b30fc19f4"
+    },
+    {
+      "path": "electron/kokoro_worker.py",
+      "bytes": 7993,
+      "sha256": "ca17843929af1b23398aaaab6bd9bf5a2036f0f84557a876bd7b3c5719af233b"
+    },
+    {
+      "path": "electron/main.cjs",
+      "bytes": 63097,
+      "sha256": "4a51339abe7e85716a259bde2703567a25bed2e36709e9b08820dcd84bd1cf1b"
+    },
+    {
+      "path": "electron/preload.cjs",
+      "bytes": 2167,
+      "sha256": "e8d771a32f1fa50397b9b55045eb6a924216c79df0b9515e521ad7631d0c230b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1995,
+      "sha256": "248b0c421ddee3acf7ea29f52c7f01a096b3fdb818176941bbd3ad8ab1437efc"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 257330,
+      "sha256": "81e3e45801d06cde5a3545262ca952b7b3322ae5bca785faf95b9a04442e945d"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2834,
+      "sha256": "615803e8430d65585fb1247ad20c5dea7723bd5c55ebf62be7d5f874ea24cad2"
+    },
+    {
+      "path": "public/icons/apple-touch-icon.png",
+      "bytes": 9026,
+      "sha256": "c55dd86bff9597ca75f50f5bd9d07294f73823fc4c59c8aea9c5007c56f3c263"
+    },
+    {
+      "path": "public/icons/icon-192.png",
+      "bytes": 12147,
+      "sha256": "ffbb3dc48eb69e7968d02ae4d896f64317bc1f9a2f0164158ed1949334fc12b9"
+    },
+    {
+      "path": "public/icons/icon-512.png",
+      "bytes": 55943,
+      "sha256": "a8adc80d449efc96fb2c65e4f0b48190283c33d9eb480d26b4d209ee721cba9e"
+    },
+    {
+      "path": "public/icons/icon-maskable-512.png",
+      "bytes": 47715,
+      "sha256": "28b22daf9a04923a05d10017b37ff1636acd5ae746def01be31f044378c75926"
+    },
+    {
+      "path": "public/manifest.json",
+      "bytes": 997,
+      "sha256": "b57228b4faaa090369b4b5cd3af678108cae47231466545f2ec82faf5dfdbbfc"
+    },
+    {
+      "path": "public/sw.js",
+      "bytes": 4340,
+      "sha256": "f06115002d8e5fc13aeda3ce536e57ee2bf054900bbfaf54b9fc7770b3954684"
+    },
+    {
+      "path": "scripts/bilingual-voice-evaluation.py",
+      "bytes": 6979,
+      "sha256": "6d297f20b1f3ce035516dc4d19c3b1d016bef65dec7b3ca29a9edbd6bc17f697"
+    },
+    {
+      "path": "scripts/build-desktop.mjs",
+      "bytes": 939,
+      "sha256": "e5213744979a8c771b3b249b52931701aa8d032eac2def53e1d9ba28ca435a77"
+    },
+    {
+      "path": "scripts/generate-icons.mjs",
+      "bytes": 4117,
+      "sha256": "47efecde032e3e79e008c54b9f70b88a878ef12da1486b4837bd8cd1b644a953"
+    },
+    {
+      "path": "scripts/generate-pronunciation-manifest.ts",
+      "bytes": 854,
+      "sha256": "44840efceb206ce39850eea0f9f2b74dc628f5a8f871ca008c8f41a1e98e17b6"
+    },
+    {
+      "path": "scripts/inaya-electron-check.cjs",
+      "bytes": 5331,
+      "sha256": "0c368c5cfada0102444b304d0bcd7ea8c1e769d044720b3478bcaea04804781e"
+    },
+    {
+      "path": "scripts/inaya-renderer-check.mjs",
+      "bytes": 4288,
+      "sha256": "c59ee8d37203c995ebb22414083ec34b1a138c4019b9958c0e32e9c47ce0951a"
+    },
+    {
+      "path": "scripts/launch-electron-source-dev.ps1",
+      "bytes": 11103,
+      "sha256": "b56838a2d5daf0d1bebf9137ad1811dbfa7c45e31ce81b66200344bbd3c3a908"
+    },
+    {
+      "path": "scripts/three-voice-electron-check.cjs",
+      "bytes": 5764,
+      "sha256": "a3c580b080f7db05bf0e3a10d28062e8b28468171755497febd5ad8964b37d91"
+    },
+    {
+      "path": "scripts/three-voice-samples.json",
+      "bytes": 3903,
+      "sha256": "27d18b22437718fec6861a428ff2b6c741e735ccb6f40198150dfd49ba196d02"
+    },
+    {
+      "path": "scripts/ui-design-electron-check.cjs",
+      "bytes": 14409,
+      "sha256": "28059b5c70c1dab60f63e64ea29c6476fa44ca109380abb7cf3634a9f7216fcb"
+    },
+    {
+      "path": "scripts/voice-settings-electron-check.cjs",
+      "bytes": 2612,
+      "sha256": "d0bcb8efb8f0033e0c16679f1f197ea9cc9bf30e3862da51e658692c5e332670"
+    },
+    {
+      "path": "server.ts",
+      "bytes": 2787,
+      "sha256": "6220b0121436784f683b00ae3046242ae3c7e94dc5680842954f4f68649de3b3"
+    },
+    {
+      "path": "server/api.ts",
+      "bytes": 80869,
+      "sha256": "29a4c984116861b8246b0b4c83c0b52ab2e890ee228c7ccfebde00a1f8921cd6"
+    },
+    {
+      "path": "server/auth.ts",
+      "bytes": 2968,
+      "sha256": "a709958bb0e832bc63106fbdadd9d2745524704a27fdb5c81f09b995a5966d3d"
+    },
+    {
+      "path": "server/credentialManager.ts",
+      "bytes": 9616,
+      "sha256": "fd00f2cbd5e6f5a7a6cedbb4f5623c9c60b04b50c031738ae1a34cbb06cda9aa"
+    },
+    {
+      "path": "server/runtimeConfig.ts",
+      "bytes": 3093,
+      "sha256": "ff94e33dfb85e7785be2047ff46555e22db82de1aadee14c6773e5c0317226eb"
+    },
+    {
+      "path": "server/securityHeaders.ts",
+      "bytes": 1417,
+      "sha256": "a1b5daa0dea72dded9b15a8a46f3e74fb9e795585935fe9afed32aa2bc6ecb4c"
+    },
+    {
+      "path": "src/App.tsx",
+      "bytes": 48307,
+      "sha256": "48b6cb4fb934d0c6e4f7f6de4392721f38168659213820e4decee7ca6898a6d3"
+    },
+    {
+      "path": "src/buildInfo.ts",
+      "bytes": 155,
+      "sha256": "28b80c20652dc7b5cfe84c63cee2796f558dbb3801901e165ec9ce35ee92b69c"
+    },
+    {
+      "path": "src/components/AccountModal.tsx",
+      "bytes": 15988,
+      "sha256": "f8fc09c264738ca4b0e71aa82a9321d8477abe8256d7c1e7a5ef076841663d3d"
+    },
+    {
+      "path": "src/components/ArcReactorCore.tsx",
+      "bytes": 9480,
+      "sha256": "a0a416db73726bcefa3dc346283ee171465ad75b049c46ebdf1ff637812669fe"
+    },
+    {
+      "path": "src/components/BilingualListeningLab.tsx",
+      "bytes": 5322,
+      "sha256": "b00e75d5f9dcfab97b3c48c66f470bbf4922429fd9eab9742250001e660a70c0"
+    },
+    {
+      "path": "src/components/ChatHUD.tsx",
+      "bytes": 11764,
+      "sha256": "b428495e35b3de563899babb745d361ce9f73bb3d89ceb89b00a564ed2b6170a"
+    },
+    {
+      "path": "src/components/CommandBar.tsx",
+      "bytes": 8483,
+      "sha256": "4a017a1f60437984324b578f299338e1d0454a66cc595d574e68adc40bbb958a"
+    },
+    {
+      "path": "src/components/LunaVoicePanel.tsx",
+      "bytes": 9621,
+      "sha256": "8c5814ebc0c3d97811db378b616f7b7f79709081ce44458dfe16538552a2bee5"
+    },
+    {
+      "path": "src/components/MemoryVaultModal.tsx",
+      "bytes": 13306,
+      "sha256": "5a26d99e982660483760da24639ad9fd5d47deca1730b1122f70ee25af7fb472"
+    },
+    {
+      "path": "src/components/PersonaSelectorModal.tsx",
+      "bytes": 7305,
+      "sha256": "d50934669feb92cfb51b487e489b4320dd9434a67020d3d686927399eb3eddfc"
+    },
+    {
+      "path": "src/components/ProviderCredentialsPanel.tsx",
+      "bytes": 16884,
+      "sha256": "e3dcb51ec8c5a791a75a3b1c9605cdf02c4df4ef2c35943abd65b1cff1ab471d"
+    },
+    {
+      "path": "src/components/SettingsModal.tsx",
+      "bytes": 102612,
+      "sha256": "ed35c6e02b26c2b376f9d9e86ffe7e82f3bc870f1774c94e6306c2f65ed9326d"
+    },
+    {
+      "path": "src/components/SetupWizard.tsx",
+      "bytes": 14617,
+      "sha256": "aabd865e5836d3bdd6f4fb6af9bc9aecc6b4eb091e7a93c5cf9cc5d04ad7c23d"
+    },
+    {
+      "path": "src/components/TalkView.tsx",
+      "bytes": 9135,
+      "sha256": "8f18fee46c995216a97e6094a72c3ac510fd07b6dd1b8f762f94f03f8243f7b2"
+    },
+    {
+      "path": "src/components/TopStatusBar.tsx",
+      "bytes": 5044,
+      "sha256": "6373e822f5d9488db41cb1e89aaa595706e304289bba339385aac5322c877211"
+    },
+    {
+      "path": "src/data/bilingualSamples.ts",
+      "bytes": 615,
+      "sha256": "f2adbc9b036e3b5d0dc9d7fb4aaa13b46d7979daeec54bc3b6061e87641d99d3"
+    },
+    {
+      "path": "src/hooks/useCloudAccount.ts",
+      "bytes": 17981,
+      "sha256": "8bcc84951dcec8f3cb3961b707200e8988ae1d385b3fb3c714148f17873d8ffb"
+    },
+    {
+      "path": "src/hooks/useConnectionStatus.ts",
+      "bytes": 2815,
+      "sha256": "4db8335fc9a57f63ca7dc4adcbc48a4b4911f0708ae7f14ac9349468d52c2113"
+    },
+    {
+      "path": "src/hooks/useDialogAccessibility.ts",
+      "bytes": 1965,
+      "sha256": "7dabf7834a931dceaecc7d16763a903da5132debfb6c09cbff531e76e7293cd4"
+    },
+    {
+      "path": "src/index.css",
+      "bytes": 12172,
+      "sha256": "7677590b4e2cff1f9765e29c08936b771813d9129d1aaf7c86ecf4f6bdc8cc83"
+    },
+    {
+      "path": "src/main.tsx",
+      "bytes": 578,
+      "sha256": "f502a3e42c26a7ab96ad91df986086cbf22d4368100c7d8db59b6efb42e28db7"
+    },
+    {
+      "path": "src/services/audioService.ts",
+      "bytes": 87528,
+      "sha256": "b62260aedcc8bc0bbfe5d4a93b36a268d5a38bff75447f26956ed5c177b5e100"
+    },
+    {
+      "path": "src/services/chatService.ts",
+      "bytes": 7733,
+      "sha256": "720d5e015d355a7099bfc7275d06732ef7cc2ae1e4bf04bb2316372a22dcaf2b"
+    },
+    {
+      "path": "src/services/cloudSyncService.ts",
+      "bytes": 7181,
+      "sha256": "db6693f74a7f1dab470ac5ef7a708e8774a0afcd71aeff8de1f0cfa60e3b1d84"
+    },
+    {
+      "path": "src/services/memoryService.ts",
+      "bytes": 4435,
+      "sha256": "9a0675c61487c9c6c3d83011a2a50bff359b6821349e3102f649e40bb8ebdfd2"
+    },
+    {
+      "path": "src/services/speechDiagnostics.ts",
+      "bytes": 5484,
+      "sha256": "9147e688bdb11e3b73a470eec64c4a6994de6643766f71139ba9fab271823908"
+    },
+    {
+      "path": "src/services/speechService.ts",
+      "bytes": 61044,
+      "sha256": "072222f81c50c1225ab848cc358ad8fba83eca9324c592a1882d4187e420ef6b"
+    },
+    {
+      "path": "src/services/supabaseClient.ts",
+      "bytes": 3428,
+      "sha256": "82d2af5057618d585c69c461cfab54439c233a0ca96ae814a3cd7e9ddaf76cf6"
+    },
+    {
+      "path": "src/types/desktop.d.ts",
+      "bytes": 3548,
+      "sha256": "460783fff0f7fa66136d630fbac82c2dfaab782048bd96e67fae25018b596473"
+    },
+    {
+      "path": "src/types/index.ts",
+      "bytes": 2077,
+      "sha256": "2a19b455611fd65513414b5654e30796b104bc2f5fa148c53d76bf81756530e1"
+    },
+    {
+      "path": "src/utils/appMode.ts",
+      "bytes": 322,
+      "sha256": "769e46437689a036f20e0722dcd9a7080e3d94827a2874b2cddc615954bb53d4"
+    },
+    {
+      "path": "src/utils/hindiPronunciation.ts",
+      "bytes": 34009,
+      "sha256": "5adb37bdf6b162ceb77b91daf0908f256ea6b4598534f798fe6cbad0733f5586"
+    },
+    {
+      "path": "src/utils/indusAudio.ts",
+      "bytes": 4368,
+      "sha256": "7e77ea1f7c3ba65aa5b2cd4dbd6d1e7ca858751ab0d686bc1d2bd342a83774a6"
+    },
+    {
+      "path": "src/utils/proactive.ts",
+      "bytes": 889,
+      "sha256": "1ab5e5ab0f5f02ff03d5615a2f1b75559371f8dd48dd43d3655248a9f9d3b0e3"
+    },
+    {
+      "path": "src/utils/settingsNavigation.ts",
+      "bytes": 2217,
+      "sha256": "18bafc11bc2c1a219713ae69f86f9620ee500cf5431c2a4823de11d4c7ec1a56"
+    },
+    {
+      "path": "src/utils/voiceDelivery.ts",
+      "bytes": 3221,
+      "sha256": "635ecfb33ffea08f925b43639d871da7b25a5206e8cb876f821602cc7fc81659"
+    },
+    {
+      "path": "src/utils/voiceSelection.ts",
+      "bytes": 1248,
+      "sha256": "4f510a97591bbac1ca08637e30d179aaf601a91f13d385ae5e74ac1bf62db9c0"
+    },
+    {
+      "path": "src/utils/voiceTiming.ts",
+      "bytes": 3598,
+      "sha256": "6b8d10e9edff9c8226ce99a978d4f1ed6fe2cc62fcc48a08e54350be2a90b276"
+    },
+    {
+      "path": "supabase/migrations/20261110000000_luna_user_state.sql",
+      "bytes": 2357,
+      "sha256": "adc865b014d8789edbf864e831b86d4d8f305affadff6d96b2172bb8c395fde3"
+    },
+    {
+      "path": "tests/auth.test.ts",
+      "bytes": 5675,
+      "sha256": "b7a55e79ffc1f038622d27829eb0f0098479374deae72d04f5847d54e6e36cf2"
+    },
+    {
+      "path": "tests/chatService.test.ts",
+      "bytes": 5504,
+      "sha256": "26696235156689c358eeea8d2700800cfb02c5f597df5ee3adf4e385dda3654a"
+    },
+    {
+      "path": "tests/cloudSync.test.ts",
+      "bytes": 4087,
+      "sha256": "6a6aa818c3a65af8b84c3c3832c32f03dfcaab1b71a4c870237bd71047600f7c"
+    },
+    {
+      "path": "tests/credentialManager.test.ts",
+      "bytes": 3006,
+      "sha256": "e2b73c2dcd67d8c2588be39972c176382e22c1fc8feb12b222d6e0a2160b6463"
+    },
+    {
+      "path": "tests/desktopServer.test.ts",
+      "bytes": 2420,
+      "sha256": "de595d54a82b347f4fa588f92833d04292983cd979f87cc1f9bf433ca43b9e01"
+    },
+    {
+      "path": "tests/fixtures/pronunciationCases.ts",
+      "bytes": 9535,
+      "sha256": "29e1a345bb36c8be9a03f724787f10cb42e336c4a62873b61e659a7451b701c1"
+    },
+    {
+      "path": "tests/hindiPronunciation.test.ts",
+      "bytes": 23609,
+      "sha256": "4f304bf9e9204135163be9b8cf9550f653f7c310e013144b6e7932c4e043e07d"
+    },
+    {
+      "path": "tests/indusAudio.test.ts",
+      "bytes": 2375,
+      "sha256": "8a7da8ea9cb3641553cac9711151178ab205be52f06919e4683820d4159defe1"
+    },
+    {
+      "path": "tests/indusMain.test.ts",
+      "bytes": 2826,
+      "sha256": "7e3fb9d4e474fe3062d29598cb88f2a5c0b643579141240824482319a9d25d69"
+    },
+    {
+      "path": "tests/indusQueue.test.ts",
+      "bytes": 8167,
+      "sha256": "9e5c90bd48dc0ad69836a0fe5a39384b446d8eff6d86d094b90e7909b5ac73e5"
+    },
+    {
+      "path": "tests/indus_worker_test.py",
+      "bytes": 2824,
+      "sha256": "cf53f928412b52877f97974ef1989207fe3cd8b69d230087dd94bb9de277c61a"
+    },
+    {
+      "path": "tests/kokoro_hindi_phonemizer_test.py",
+      "bytes": 4122,
+      "sha256": "567302ad3254ed798b8e91539edee9ff2d3e5a71df6c8c39b1f5fe2b44ebfc4e"
+    },
+    {
+      "path": "tests/proactive.test.ts",
+      "bytes": 885,
+      "sha256": "22b73391c1291117bd2c57815fcec569096965048614abedbd32311e5aab82e4"
+    },
+    {
+      "path": "tests/pronunciationDataset.test.ts",
+      "bytes": 4783,
+      "sha256": "808be96e282e417ee69a3385450335e01830ad779370d5aeb8fc9d5b93d4bc25"
+    },
+    {
+      "path": "tests/pwa.test.ts",
+      "bytes": 4922,
+      "sha256": "f422f3696269f7644a99fd9b08fd17fb1eb67fbb8d5a643eea670e6d7113a45f"
+    },
+    {
+      "path": "tests/securityHeaders.test.ts",
+      "bytes": 1363,
+      "sha256": "42673e2dac6bdae30c7cbb5c8f565907042f17e2afc6e65e8c37935bc3a18383"
+    },
+    {
+      "path": "tests/serverApi.test.ts",
+      "bytes": 36435,
+      "sha256": "dc1c5d6f7e21bad9980e76deb2e8d710edf91aad3eaf7f680bd83807ae52811e"
+    },
+    {
+      "path": "tests/settingsNavigation.test.ts",
+      "bytes": 2316,
+      "sha256": "84fac6401db9d3dd22aa0e20562f24ed6dcc0d400b0520ec44191213cae4f253"
+    },
+    {
+      "path": "tests/speechDiagnostics.test.ts",
+      "bytes": 2869,
+      "sha256": "a6fed0adbad80a4785831b8a3fddcd028ef7818dc6c2f3f403f390292a573682"
+    },
+    {
+      "path": "tests/voiceSelection.test.ts",
+      "bytes": 5581,
+      "sha256": "03aa15b85a9e9b781c7afc85fc1c2aa0f730a2a3814e639b9430147d3ce01525"
+    },
+    {
+      "path": "tests/voiceService.test.ts",
+      "bytes": 72370,
+      "sha256": "41c59af84daa1dfaf431a67219c35eef58cc6c5b017eedebae5f86cf6f7ddd4e"
+    },
+    {
+      "path": "tests/voiceTiming.test.ts",
+      "bytes": 1528,
+      "sha256": "5fa56c12406d86f90fd1ba0e91fe97399cb699fbf0dbf4c678476cb490a9fc91"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 640,
+      "sha256": "cff5a48a41ae0df2e791c830dd7650501a5c31e9bd6286c13e18bf873e8e1c3a"
+    },
+    {
+      "path": "validation/RESULTS.md",
+      "bytes": 3391,
+      "sha256": "1546c81d68e922971d6d3c70ea7f77dc7b7cda4c0b190f18c28c01c566b43b7a"
+    },
+    {
+      "path": "validation/offline-test-guard.mjs",
+      "bytes": 1675,
+      "sha256": "0a798357a2d29ee72e2ef6509272c9a93135a3b30f2381eeaa446abb5fbf5e7a"
+    },
+    {
+      "path": "validation/source-comparison.json",
+      "bytes": 33498,
+      "sha256": "32d2da54d07c15fef9c9290670d07d0ffc2b38595980fcd23800013ac7ba3040"
+    },
+    {
+      "path": "vite.config.ts",
+      "bytes": 2959,
+      "sha256": "e3d385ecbd24749c480ac0f6fb6f3885050038f89238c98684e8c19c27bd52b3"
+    }
+  ]
+}

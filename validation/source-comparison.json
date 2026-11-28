@@ -1,0 +1,842 @@
+{
+  "sourceBranch": "codex/electron-desktop",
+  "sourceCommit": "36145a0a31920e5aaf2aef78dc982b2e6af6c15e",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sourceSha256": "7c33d7d7a1703311e503d30366fabf6e2baf0dfadf8cce70b5170278f24f4dfb",
+      "exportSha256": "abde0d9df1042452ecf989a8490c9447ecdece039d20383e529056153e8a02d5",
+      "bytes": 665,
+      "changes": [
+        "Expanded export-only exclusions"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": ".node-version",
+      "sourceSha256": "b911698dc3cf3227d34d0ad6727f1c4408791203c9665de99ab959331a1fb07d",
+      "exportSha256": "b911698dc3cf3227d34d0ad6727f1c4408791203c9665de99ab959331a1fb07d",
+      "bytes": 8,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "build-resources/luna.ico",
+      "sourceSha256": "e323cf0a591eabd1567f3ddb5be08b20bebe631267b257591596848123eed07d",
+      "exportSha256": "e323cf0a591eabd1567f3ddb5be08b20bebe631267b257591596848123eed07d",
+      "bytes": 41086,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "electron/main.cjs",
+      "sourceSha256": "73b750d1fb38a5030a7ffb3770783f2934b1bc871d65230082007cba69092b79",
+      "exportSha256": "4a51339abe7e85716a259bde2703567a25bed2e36709e9b08820dcd84bd1cf1b",
+      "bytes": 63097,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "index.html",
+      "sourceSha256": "248b0c421ddee3acf7ea29f52c7f01a096b3fdb818176941bbd3ad8ab1437efc",
+      "exportSha256": "248b0c421ddee3acf7ea29f52c7f01a096b3fdb818176941bbd3ad8ab1437efc",
+      "bytes": 1995,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "package-lock.json",
+      "sourceSha256": "81e3e45801d06cde5a3545262ca952b7b3322ae5bca785faf95b9a04442e945d",
+      "exportSha256": "81e3e45801d06cde5a3545262ca952b7b3322ae5bca785faf95b9a04442e945d",
+      "bytes": 257330,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "package.json",
+      "sourceSha256": "0b8a9ba54ca3043e300561bedefb7d0e5c52ce650e3710a51dec03c99a404903",
+      "exportSha256": "615803e8430d65585fb1247ad20c5dea7723bd5c55ebf62be7d5f874ea24cad2",
+      "bytes": 2834,
+      "changes": [
+        "Removed commands for excluded private-recording helpers; added source-launch alias"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "public/icons/apple-touch-icon.png",
+      "sourceSha256": "c55dd86bff9597ca75f50f5bd9d07294f73823fc4c59c8aea9c5007c56f3c263",
+      "exportSha256": "c55dd86bff9597ca75f50f5bd9d07294f73823fc4c59c8aea9c5007c56f3c263",
+      "bytes": 9026,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "public/icons/icon-192.png",
+      "sourceSha256": "ffbb3dc48eb69e7968d02ae4d896f64317bc1f9a2f0164158ed1949334fc12b9",
+      "exportSha256": "ffbb3dc48eb69e7968d02ae4d896f64317bc1f9a2f0164158ed1949334fc12b9",
+      "bytes": 12147,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "public/icons/icon-512.png",
+      "sourceSha256": "a8adc80d449efc96fb2c65e4f0b48190283c33d9eb480d26b4d209ee721cba9e",
+      "exportSha256": "a8adc80d449efc96fb2c65e4f0b48190283c33d9eb480d26b4d209ee721cba9e",
+      "bytes": 55943,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "public/icons/icon-maskable-512.png",
+      "sourceSha256": "28b22daf9a04923a05d10017b37ff1636acd5ae746def01be31f044378c75926",
+      "exportSha256": "28b22daf9a04923a05d10017b37ff1636acd5ae746def01be31f044378c75926",
+      "bytes": 47715,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "public/manifest.json",
+      "sourceSha256": "b57228b4faaa090369b4b5cd3af678108cae47231466545f2ec82faf5dfdbbfc",
+      "exportSha256": "b57228b4faaa090369b4b5cd3af678108cae47231466545f2ec82faf5dfdbbfc",
+      "bytes": 997,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "public/sw.js",
+      "sourceSha256": "f06115002d8e5fc13aeda3ce536e57ee2bf054900bbfaf54b9fc7770b3954684",
+      "exportSha256": "f06115002d8e5fc13aeda3ce536e57ee2bf054900bbfaf54b9fc7770b3954684",
+      "bytes": 4340,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "scripts/build-desktop.mjs",
+      "sourceSha256": "e5213744979a8c771b3b249b52931701aa8d032eac2def53e1d9ba28ca435a77",
+      "exportSha256": "e5213744979a8c771b3b249b52931701aa8d032eac2def53e1d9ba28ca435a77",
+      "bytes": 939,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "scripts/generate-icons.mjs",
+      "sourceSha256": "47efecde032e3e79e008c54b9f70b88a878ef12da1486b4837bd8cd1b644a953",
+      "exportSha256": "47efecde032e3e79e008c54b9f70b88a878ef12da1486b4837bd8cd1b644a953",
+      "bytes": 4117,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "server.ts",
+      "sourceSha256": "6220b0121436784f683b00ae3046242ae3c7e94dc5680842954f4f68649de3b3",
+      "exportSha256": "6220b0121436784f683b00ae3046242ae3c7e94dc5680842954f4f68649de3b3",
+      "bytes": 2787,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "server/api.ts",
+      "sourceSha256": "070719bfe04bc830366fda97bcd5a4801969f1dff5de72abf4f2f8ef91490555",
+      "exportSha256": "29a4c984116861b8246b0b4c83c0b52ab2e890ee228c7ccfebde00a1f8921cd6",
+      "bytes": 80869,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "server/auth.ts",
+      "sourceSha256": "a709958bb0e832bc63106fbdadd9d2745524704a27fdb5c81f09b995a5966d3d",
+      "exportSha256": "a709958bb0e832bc63106fbdadd9d2745524704a27fdb5c81f09b995a5966d3d",
+      "bytes": 2968,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "server/runtimeConfig.ts",
+      "sourceSha256": "ff94e33dfb85e7785be2047ff46555e22db82de1aadee14c6773e5c0317226eb",
+      "exportSha256": "ff94e33dfb85e7785be2047ff46555e22db82de1aadee14c6773e5c0317226eb",
+      "bytes": 3093,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "server/securityHeaders.ts",
+      "sourceSha256": "a1b5daa0dea72dded9b15a8a46f3e74fb9e795585935fe9afed32aa2bc6ecb4c",
+      "exportSha256": "a1b5daa0dea72dded9b15a8a46f3e74fb9e795585935fe9afed32aa2bc6ecb4c",
+      "bytes": 1417,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/App.tsx",
+      "sourceSha256": "41d92ef2444584c711777d901180c7d003f43b2ec3e813f73384acfc06b894e0",
+      "exportSha256": "48b6cb4fb934d0c6e4f7f6de4392721f38168659213820e4decee7ca6898a6d3",
+      "bytes": 48307,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Neutral first-launch profile defaults"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "src/components/AccountModal.tsx",
+      "sourceSha256": "f8fc09c264738ca4b0e71aa82a9321d8477abe8256d7c1e7a5ef076841663d3d",
+      "exportSha256": "f8fc09c264738ca4b0e71aa82a9321d8477abe8256d7c1e7a5ef076841663d3d",
+      "bytes": 15988,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/ArcReactorCore.tsx",
+      "sourceSha256": "a0a416db73726bcefa3dc346283ee171465ad75b049c46ebdf1ff637812669fe",
+      "exportSha256": "a0a416db73726bcefa3dc346283ee171465ad75b049c46ebdf1ff637812669fe",
+      "bytes": 9480,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/ChatHUD.tsx",
+      "sourceSha256": "b428495e35b3de563899babb745d361ce9f73bb3d89ceb89b00a564ed2b6170a",
+      "exportSha256": "b428495e35b3de563899babb745d361ce9f73bb3d89ceb89b00a564ed2b6170a",
+      "bytes": 11764,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/CommandBar.tsx",
+      "sourceSha256": "4a017a1f60437984324b578f299338e1d0454a66cc595d574e68adc40bbb958a",
+      "exportSha256": "4a017a1f60437984324b578f299338e1d0454a66cc595d574e68adc40bbb958a",
+      "bytes": 8483,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/MemoryVaultModal.tsx",
+      "sourceSha256": "5a26d99e982660483760da24639ad9fd5d47deca1730b1122f70ee25af7fb472",
+      "exportSha256": "5a26d99e982660483760da24639ad9fd5d47deca1730b1122f70ee25af7fb472",
+      "bytes": 13306,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/PersonaSelectorModal.tsx",
+      "sourceSha256": "40ee20ea13017aafb74daa9a992112f746e3c6b8e484d57e501c2300c7e5b135",
+      "exportSha256": "d50934669feb92cfb51b487e489b4320dd9434a67020d3d686927399eb3eddfc",
+      "bytes": 7305,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "src/components/SettingsModal.tsx",
+      "sourceSha256": "501ec9e8fea4ec11a1871940ddccd08432c8737d8781f222e98fb042cc7536be",
+      "exportSha256": "ed35c6e02b26c2b376f9d9e86ffe7e82f3bc870f1774c94e6306c2f65ed9326d",
+      "bytes": 102612,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "src/components/TalkView.tsx",
+      "sourceSha256": "8f18fee46c995216a97e6094a72c3ac510fd07b6dd1b8f762f94f03f8243f7b2",
+      "exportSha256": "8f18fee46c995216a97e6094a72c3ac510fd07b6dd1b8f762f94f03f8243f7b2",
+      "bytes": 9135,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/TopStatusBar.tsx",
+      "sourceSha256": "6373e822f5d9488db41cb1e89aaa595706e304289bba339385aac5322c877211",
+      "exportSha256": "6373e822f5d9488db41cb1e89aaa595706e304289bba339385aac5322c877211",
+      "bytes": 5044,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/hooks/useCloudAccount.ts",
+      "sourceSha256": "8bcc84951dcec8f3cb3961b707200e8988ae1d385b3fb3c714148f17873d8ffb",
+      "exportSha256": "8bcc84951dcec8f3cb3961b707200e8988ae1d385b3fb3c714148f17873d8ffb",
+      "bytes": 17981,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/hooks/useConnectionStatus.ts",
+      "sourceSha256": "4db8335fc9a57f63ca7dc4adcbc48a4b4911f0708ae7f14ac9349468d52c2113",
+      "exportSha256": "4db8335fc9a57f63ca7dc4adcbc48a4b4911f0708ae7f14ac9349468d52c2113",
+      "bytes": 2815,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/index.css",
+      "sourceSha256": "7677590b4e2cff1f9765e29c08936b771813d9129d1aaf7c86ecf4f6bdc8cc83",
+      "exportSha256": "7677590b4e2cff1f9765e29c08936b771813d9129d1aaf7c86ecf4f6bdc8cc83",
+      "bytes": 12172,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/main.tsx",
+      "sourceSha256": "f502a3e42c26a7ab96ad91df986086cbf22d4368100c7d8db59b6efb42e28db7",
+      "exportSha256": "f502a3e42c26a7ab96ad91df986086cbf22d4368100c7d8db59b6efb42e28db7",
+      "bytes": 578,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/services/audioService.ts",
+      "sourceSha256": "b62260aedcc8bc0bbfe5d4a93b36a268d5a38bff75447f26956ed5c177b5e100",
+      "exportSha256": "b62260aedcc8bc0bbfe5d4a93b36a268d5a38bff75447f26956ed5c177b5e100",
+      "bytes": 87528,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/services/chatService.ts",
+      "sourceSha256": "720d5e015d355a7099bfc7275d06732ef7cc2ae1e4bf04bb2316372a22dcaf2b",
+      "exportSha256": "720d5e015d355a7099bfc7275d06732ef7cc2ae1e4bf04bb2316372a22dcaf2b",
+      "bytes": 7733,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/services/cloudSyncService.ts",
+      "sourceSha256": "db6693f74a7f1dab470ac5ef7a708e8774a0afcd71aeff8de1f0cfa60e3b1d84",
+      "exportSha256": "db6693f74a7f1dab470ac5ef7a708e8774a0afcd71aeff8de1f0cfa60e3b1d84",
+      "bytes": 7181,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/services/memoryService.ts",
+      "sourceSha256": "96375fa3350823557869253b5a8e49bf3616e3e663e35a7de0bb05a515b1da82",
+      "exportSha256": "9a0675c61487c9c6c3d83011a2a50bff359b6821349e3102f649e40bb8ebdfd2",
+      "bytes": 4435,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Removed owner-specific seeded memory and owner-specific legacy reset; memory CRUD retained"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "src/services/speechService.ts",
+      "sourceSha256": "072222f81c50c1225ab848cc358ad8fba83eca9324c592a1882d4187e420ef6b",
+      "exportSha256": "072222f81c50c1225ab848cc358ad8fba83eca9324c592a1882d4187e420ef6b",
+      "bytes": 61044,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/services/supabaseClient.ts",
+      "sourceSha256": "82d2af5057618d585c69c461cfab54439c233a0ca96ae814a3cd7e9ddaf76cf6",
+      "exportSha256": "82d2af5057618d585c69c461cfab54439c233a0ca96ae814a3cd7e9ddaf76cf6",
+      "bytes": 3428,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/types/index.ts",
+      "sourceSha256": "2a19b455611fd65513414b5654e30796b104bc2f5fa148c53d76bf81756530e1",
+      "exportSha256": "2a19b455611fd65513414b5654e30796b104bc2f5fa148c53d76bf81756530e1",
+      "bytes": 2077,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/appMode.ts",
+      "sourceSha256": "769e46437689a036f20e0722dcd9a7080e3d94827a2874b2cddc615954bb53d4",
+      "exportSha256": "769e46437689a036f20e0722dcd9a7080e3d94827a2874b2cddc615954bb53d4",
+      "bytes": 322,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "supabase/migrations/20261110000000_luna_user_state.sql",
+      "sourceSha256": "adc865b014d8789edbf864e831b86d4d8f305affadff6d96b2172bb8c395fde3",
+      "exportSha256": "adc865b014d8789edbf864e831b86d4d8f305affadff6d96b2172bb8c395fde3",
+      "bytes": 2357,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/auth.test.ts",
+      "sourceSha256": "b7a55e79ffc1f038622d27829eb0f0098479374deae72d04f5847d54e6e36cf2",
+      "exportSha256": "b7a55e79ffc1f038622d27829eb0f0098479374deae72d04f5847d54e6e36cf2",
+      "bytes": 5675,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/chatService.test.ts",
+      "sourceSha256": "f9221b89b2ba427eafc66c1616019f675bfb63c69a0ef432bcc5dfbb04925e5b",
+      "exportSha256": "26696235156689c358eeea8d2700800cfb02c5f597df5ee3adf4e385dda3654a",
+      "bytes": 5504,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/cloudSync.test.ts",
+      "sourceSha256": "6a6aa818c3a65af8b84c3c3832c32f03dfcaab1b71a4c870237bd71047600f7c",
+      "exportSha256": "6a6aa818c3a65af8b84c3c3832c32f03dfcaab1b71a4c870237bd71047600f7c",
+      "bytes": 4087,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/desktopServer.test.ts",
+      "sourceSha256": "de595d54a82b347f4fa588f92833d04292983cd979f87cc1f9bf433ca43b9e01",
+      "exportSha256": "de595d54a82b347f4fa588f92833d04292983cd979f87cc1f9bf433ca43b9e01",
+      "bytes": 2420,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/pwa.test.ts",
+      "sourceSha256": "f422f3696269f7644a99fd9b08fd17fb1eb67fbb8d5a643eea670e6d7113a45f",
+      "exportSha256": "f422f3696269f7644a99fd9b08fd17fb1eb67fbb8d5a643eea670e6d7113a45f",
+      "bytes": 4922,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/securityHeaders.test.ts",
+      "sourceSha256": "42673e2dac6bdae30c7cbb5c8f565907042f17e2afc6e65e8c37935bc3a18383",
+      "exportSha256": "42673e2dac6bdae30c7cbb5c8f565907042f17e2afc6e65e8c37935bc3a18383",
+      "bytes": 1363,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/serverApi.test.ts",
+      "sourceSha256": "96214fe09d0aa727719c75aef687ea7457f8d84e331e0e634d3f145dbbe9d26c",
+      "exportSha256": "dc1c5d6f7e21bad9980e76deb2e8d710edf91aad3eaf7f680bd83807ae52811e",
+      "bytes": 36435,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/voiceService.test.ts",
+      "sourceSha256": "96e344ddd3522205311c2dd6dd49a860de71cf0162572c7e49e0e289d81d8ee9",
+      "exportSha256": "41c59af84daa1dfaf431a67219c35eef58cc6c5b017eedebae5f86cf6f7ddd4e",
+      "bytes": 72370,
+      "changes": [
+        "Two held private-recording-helper checks explicitly skipped when helpers absent"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tsconfig.json",
+      "sourceSha256": "cff5a48a41ae0df2e791c830dd7650501a5c31e9bd6286c13e18bf873e8e1c3a",
+      "exportSha256": "cff5a48a41ae0df2e791c830dd7650501a5c31e9bd6286c13e18bf873e8e1c3a",
+      "bytes": 640,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "vite.config.ts",
+      "sourceSha256": "e3d385ecbd24749c480ac0f6fb6f3885050038f89238c98684e8c19c27bd52b3",
+      "exportSha256": "e3d385ecbd24749c480ac0f6fb6f3885050038f89238c98684e8c19c27bd52b3",
+      "bytes": 2959,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "electron/indus_worker.py",
+      "sourceSha256": "7c4c40c36c442a4777af5d2e7e102e136faa2e75b7e22504be70a85b30fc19f4",
+      "exportSha256": "7c4c40c36c442a4777af5d2e7e102e136faa2e75b7e22504be70a85b30fc19f4",
+      "bytes": 9281,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "electron/kokoro_worker.py",
+      "sourceSha256": "ca17843929af1b23398aaaab6bd9bf5a2036f0f84557a876bd7b3c5719af233b",
+      "exportSha256": "ca17843929af1b23398aaaab6bd9bf5a2036f0f84557a876bd7b3c5719af233b",
+      "bytes": 7993,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "electron/preload.cjs",
+      "sourceSha256": "e8d771a32f1fa50397b9b55045eb6a924216c79df0b9515e521ad7631d0c230b",
+      "exportSha256": "e8d771a32f1fa50397b9b55045eb6a924216c79df0b9515e521ad7631d0c230b",
+      "bytes": 2167,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "scripts/bilingual-voice-evaluation.py",
+      "sourceSha256": "3b48faf4ddb2baa4e50ffdd5be1a93a094841a174dd921fab1e1ecbfed812c2e",
+      "exportSha256": "6d297f20b1f3ce035516dc4d19c3b1d016bef65dec7b3ca29a9edbd6bc17f697",
+      "bytes": 6979,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "scripts/generate-pronunciation-manifest.ts",
+      "sourceSha256": "44840efceb206ce39850eea0f9f2b74dc628f5a8f871ca008c8f41a1e98e17b6",
+      "exportSha256": "44840efceb206ce39850eea0f9f2b74dc628f5a8f871ca008c8f41a1e98e17b6",
+      "bytes": 854,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "scripts/inaya-electron-check.cjs",
+      "sourceSha256": "bc37c94f61c621063aefa34e4ac4db918f9957b311df1d22e0a6e755791fea9c",
+      "exportSha256": "0c368c5cfada0102444b304d0bcd7ea8c1e769d044720b3478bcaea04804781e",
+      "bytes": 5331,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Matched isolated export launcher port"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "scripts/inaya-renderer-check.mjs",
+      "sourceSha256": "c59ee8d37203c995ebb22414083ec34b1a138c4019b9958c0e32e9c47ce0951a",
+      "exportSha256": "c59ee8d37203c995ebb22414083ec34b1a138c4019b9958c0e32e9c47ce0951a",
+      "bytes": 4288,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "scripts/launch-electron-source-dev.ps1",
+      "sourceSha256": "f8f303547071cb76112c2cf2ed161ac3838fc3f93bfb9f383b908be135d6851d",
+      "exportSha256": "b56838a2d5daf0d1bebf9137ad1811dbfa7c45e31ce81b66200344bbd3c3a908",
+      "bytes": 11103,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Export-local runtime/log output, separate profile/port, npm Electron runtime, optional Inaya provisioning",
+        "Separate export profile/port, npm Electron, optional externally provisioned Inaya, export-only logs"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "scripts/three-voice-electron-check.cjs",
+      "sourceSha256": "c91fe2fb94ddb157da5ce9826bae8ca831e0f678065aa01016d5b7319fffdd75",
+      "exportSha256": "a3c580b080f7db05bf0e3a10d28062e8b28468171755497febd5ad8964b37d91",
+      "bytes": 5764,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Matched isolated export launcher port"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "scripts/three-voice-samples.json",
+      "sourceSha256": "0ee07c799a27ae3d075511cca1ccc587e2ecad82cdc4d5b32f6e59feaf808e1c",
+      "exportSha256": "27d18b22437718fec6861a428ff2b6c741e735ccb6f40198150dfd49ba196d02",
+      "bytes": 3903,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "scripts/ui-design-electron-check.cjs",
+      "sourceSha256": "6dba38169ec15402ec485471d6ed748933183be376ef9fe007d6aa089b693b11",
+      "exportSha256": "28059b5c70c1dab60f63e64ea29c6476fa44ca109380abb7cf3634a9f7216fcb",
+      "bytes": 14409,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Matched isolated export launcher port"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "scripts/voice-settings-electron-check.cjs",
+      "sourceSha256": "56bcdca4e915cee31ee47fbf9360570d49954002d706203b75e771505176fc5d",
+      "exportSha256": "d0bcb8efb8f0033e0c16679f1f197ea9cc9bf30e3862da51e658692c5e332670",
+      "bytes": 2612,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Matched isolated export launcher port"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "server/credentialManager.ts",
+      "sourceSha256": "fd00f2cbd5e6f5a7a6cedbb4f5623c9c60b04b50c031738ae1a34cbb06cda9aa",
+      "exportSha256": "fd00f2cbd5e6f5a7a6cedbb4f5623c9c60b04b50c031738ae1a34cbb06cda9aa",
+      "bytes": 9616,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/buildInfo.ts",
+      "sourceSha256": "28b80c20652dc7b5cfe84c63cee2796f558dbb3801901e165ec9ce35ee92b69c",
+      "exportSha256": "28b80c20652dc7b5cfe84c63cee2796f558dbb3801901e165ec9ce35ee92b69c",
+      "bytes": 155,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/BilingualListeningLab.tsx",
+      "sourceSha256": "ca3d1225b27be4271d055d35970654708bfe22d91240d762c4db48d1bfd8f9a1",
+      "exportSha256": "b00e75d5f9dcfab97b3c48c66f470bbf4922429fd9eab9742250001e660a70c0",
+      "bytes": 5322,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Private historical imports replaced with empty typed catalog and unavailable notice"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "src/components/LunaVoicePanel.tsx",
+      "sourceSha256": "8c5814ebc0c3d97811db378b616f7b7f79709081ce44458dfe16538552a2bee5",
+      "exportSha256": "8c5814ebc0c3d97811db378b616f7b7f79709081ce44458dfe16538552a2bee5",
+      "bytes": 9621,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/ProviderCredentialsPanel.tsx",
+      "sourceSha256": "e3dcb51ec8c5a791a75a3b1c9605cdf02c4df4ef2c35943abd65b1cff1ab471d",
+      "exportSha256": "e3dcb51ec8c5a791a75a3b1c9605cdf02c4df4ef2c35943abd65b1cff1ab471d",
+      "bytes": 16884,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/components/SetupWizard.tsx",
+      "sourceSha256": "aabd865e5836d3bdd6f4fb6af9bc9aecc6b4eb091e7a93c5cf9cc5d04ad7c23d",
+      "exportSha256": "aabd865e5836d3bdd6f4fb6af9bc9aecc6b4eb091e7a93c5cf9cc5d04ad7c23d",
+      "bytes": 14617,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/hooks/useDialogAccessibility.ts",
+      "sourceSha256": "7dabf7834a931dceaecc7d16763a903da5132debfb6c09cbff531e76e7293cd4",
+      "exportSha256": "7dabf7834a931dceaecc7d16763a903da5132debfb6c09cbff531e76e7293cd4",
+      "bytes": 1965,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/services/speechDiagnostics.ts",
+      "sourceSha256": "9147e688bdb11e3b73a470eec64c4a6994de6643766f71139ba9fab271823908",
+      "exportSha256": "9147e688bdb11e3b73a470eec64c4a6994de6643766f71139ba9fab271823908",
+      "bytes": 5484,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/types/desktop.d.ts",
+      "sourceSha256": "460783fff0f7fa66136d630fbac82c2dfaab782048bd96e67fae25018b596473",
+      "exportSha256": "460783fff0f7fa66136d630fbac82c2dfaab782048bd96e67fae25018b596473",
+      "bytes": 3548,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/hindiPronunciation.ts",
+      "sourceSha256": "35bb7a1f2f6dccb3fc2e8c50d9f8dd3d5aac3426fecba81f6a9b5131ebaa7496",
+      "exportSha256": "5adb37bdf6b162ceb77b91daf0908f256ea6b4598534f798fe6cbad0733f5586",
+      "bytes": 34009,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Owner-name examples and historical screenshot example anonymized"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "src/utils/indusAudio.ts",
+      "sourceSha256": "7e77ea1f7c3ba65aa5b2cd4dbd6d1e7ca858751ab0d686bc1d2bd342a83774a6",
+      "exportSha256": "7e77ea1f7c3ba65aa5b2cd4dbd6d1e7ca858751ab0d686bc1d2bd342a83774a6",
+      "bytes": 4368,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/proactive.ts",
+      "sourceSha256": "1ab5e5ab0f5f02ff03d5615a2f1b75559371f8dd48dd43d3655248a9f9d3b0e3",
+      "exportSha256": "1ab5e5ab0f5f02ff03d5615a2f1b75559371f8dd48dd43d3655248a9f9d3b0e3",
+      "bytes": 889,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/settingsNavigation.ts",
+      "sourceSha256": "18bafc11bc2c1a219713ae69f86f9620ee500cf5431c2a4823de11d4c7ec1a56",
+      "exportSha256": "18bafc11bc2c1a219713ae69f86f9620ee500cf5431c2a4823de11d4c7ec1a56",
+      "bytes": 2217,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/voiceDelivery.ts",
+      "sourceSha256": "635ecfb33ffea08f925b43639d871da7b25a5206e8cb876f821602cc7fc81659",
+      "exportSha256": "635ecfb33ffea08f925b43639d871da7b25a5206e8cb876f821602cc7fc81659",
+      "bytes": 3221,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/voiceSelection.ts",
+      "sourceSha256": "4f510a97591bbac1ca08637e30d179aaf601a91f13d385ae5e74ac1bf62db9c0",
+      "exportSha256": "4f510a97591bbac1ca08637e30d179aaf601a91f13d385ae5e74ac1bf62db9c0",
+      "bytes": 1248,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "src/utils/voiceTiming.ts",
+      "sourceSha256": "6b8d10e9edff9c8226ce99a978d4f1ed6fe2cc62fcc48a08e54350be2a90b276",
+      "exportSha256": "6b8d10e9edff9c8226ce99a978d4f1ed6fe2cc62fcc48a08e54350be2a90b276",
+      "bytes": 3598,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/credentialManager.test.ts",
+      "sourceSha256": "e2b73c2dcd67d8c2588be39972c176382e22c1fc8feb12b222d6e0a2160b6463",
+      "exportSha256": "e2b73c2dcd67d8c2588be39972c176382e22c1fc8feb12b222d6e0a2160b6463",
+      "bytes": 3006,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/fixtures/pronunciationCases.ts",
+      "sourceSha256": "94caa82cf3eb3fbd8784d3351c588f807d78d1554d141e7846956156dace9368",
+      "exportSha256": "29e1a345bb36c8be9a03f724787f10cb42e336c4a62873b61e659a7451b701c1",
+      "bytes": 9535,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "Marked proper-name fixture as synthetic",
+        "Synthetic proper-name example; generated-audio status now requires-local-generation"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/hindiPronunciation.test.ts",
+      "sourceSha256": "31136bb40c3a304caf26a63f36ba0f69c046cf7a30c81c5706d5e97b37c731d7",
+      "exportSha256": "4f304bf9e9204135163be9b8cf9550f653f7c310e013144b6e7932c4e043e07d",
+      "bytes": 23609,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/indusAudio.test.ts",
+      "sourceSha256": "8a7da8ea9cb3641553cac9711151178ab205be52f06919e4683820d4159defe1",
+      "exportSha256": "8a7da8ea9cb3641553cac9711151178ab205be52f06919e4683820d4159defe1",
+      "bytes": 2375,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/indusMain.test.ts",
+      "sourceSha256": "7e3fb9d4e474fe3062d29598cb88f2a5c0b643579141240824482319a9d25d69",
+      "exportSha256": "7e3fb9d4e474fe3062d29598cb88f2a5c0b643579141240824482319a9d25d69",
+      "bytes": 2826,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/indusQueue.test.ts",
+      "sourceSha256": "2ff407b904b7fbfced0c97d8e43375da2706d796f57ac8cc0b8201a17223b70b",
+      "exportSha256": "9e5c90bd48dc0ad69836a0fe5a39384b446d8eff6d86d094b90e7909b5ac73e5",
+      "bytes": 8167,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/indus_worker_test.py",
+      "sourceSha256": "cf53f928412b52877f97974ef1989207fe3cd8b69d230087dd94bb9de277c61a",
+      "exportSha256": "cf53f928412b52877f97974ef1989207fe3cd8b69d230087dd94bb9de277c61a",
+      "bytes": 2824,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/kokoro_hindi_phonemizer_test.py",
+      "sourceSha256": "b3734e913bf872bd47aacd90cc084f37202874a3d7abd276bad1b475edc4e913",
+      "exportSha256": "567302ad3254ed798b8e91539edee9ff2d3e5a71df6c8c39b1f5fe2b44ebfc4e",
+      "bytes": 4122,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/proactive.test.ts",
+      "sourceSha256": "22b73391c1291117bd2c57815fcec569096965048614abedbd32311e5aab82e4",
+      "exportSha256": "22b73391c1291117bd2c57815fcec569096965048614abedbd32311e5aab82e4",
+      "bytes": 885,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/pronunciationDataset.test.ts",
+      "sourceSha256": "a58447e97818d2f843a983bcd226a9fb3016e68812c9d83081de75798897aae7",
+      "exportSha256": "808be96e282e417ee69a3385450335e01830ad779370d5aeb8fc9d5b93d4bc25",
+      "bytes": 4783,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name",
+        "44 real-audio checks explicitly opt-in; shared header parser checked with synthetic in-memory PCM"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/settingsNavigation.test.ts",
+      "sourceSha256": "84fac6401db9d3dd22aa0e20562f24ed6dcc0d400b0520ec44191213cae4f253",
+      "exportSha256": "84fac6401db9d3dd22aa0e20562f24ed6dcc0d400b0520ec44191213cae4f253",
+      "bytes": 2316,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/speechDiagnostics.test.ts",
+      "sourceSha256": "a6fed0adbad80a4785831b8a3fddcd028ef7818dc6c2f3f403f390292a573682",
+      "exportSha256": "a6fed0adbad80a4785831b8a3fddcd028ef7818dc6c2f3f403f390292a573682",
+      "bytes": 2869,
+      "changes": [],
+      "identicalToSource": true
+    },
+    {
+      "path": "tests/voiceSelection.test.ts",
+      "sourceSha256": "c508c3201f9df9242af7aedbf58751aa32d9cbef8d86430bda4913cca8144f3b",
+      "exportSha256": "03aa15b85a9e9b781c7afc85fc1c2aa0f730a2a3814e639b9430147d3ce01525",
+      "bytes": 5581,
+      "changes": [
+        "Anonymized owner examples and/or isolated development profile name"
+      ],
+      "identicalToSource": false
+    },
+    {
+      "path": "tests/voiceTiming.test.ts",
+      "sourceSha256": "5fa56c12406d86f90fd1ba0e91fe97399cb699fbf0dbf4c678476cb490a9fc91",
+      "exportSha256": "5fa56c12406d86f90fd1ba0e91fe97399cb699fbf0dbf4c678476cb490a9fc91",
+      "bytes": 1528,
+      "changes": [],
+      "identicalToSource": true
+    }
+  ],
+  "originalVerification": {
+    "verifiedOn": "2026-11-28",
+    "reviewedSourceHashesUnchanged": 95,
+    "sourceBranchAndHeadUnchanged": true,
+    "trackedModified": 25,
+    "untrackedEntries": 59,
+    "untrackedFiles": 837,
+    "staged": 0,
+    "remotes": 0,
+    "scope": "All 95 source hashes in this comparison match the original. Counts/branch/HEAD match preparation baseline. Earlier 2026-11-26 verification also compared 97 candidate source hashes, full Git status, refs and path inventories. Credentials/private recordings were not opened for hashing."
+  }
+}
